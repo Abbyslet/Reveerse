@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Producto | Reverse</title>
+  <meta name="description" content="Conoce la historia, el estado y el precio de esta pieza de segunda mano en Reverse.">
+  <link rel="shortcut icon" href="./assets/images/reverse-icon.png" type="image/png">
+  <link rel="stylesheet" href="./assets/css/style.css?v=20261207n">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;700&family=Mr+De+Haviland&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="product-page-body">
+  <header class="product-page-header">
+    <div class="product-page-header-inner">
+      <a class="product-page-logo" href="./index.html" aria-label="Volver al inicio de Reverse">
+        <img src="./assets/images/reverse-logo.png" alt="Reverse">
+      </a>
+      <button class="header-action-btn" type="button" aria-label="Abrir menú" aria-expanded="false" data-product-menu-open><ion-icon name="menu-outline" aria-hidden="true"></ion-icon></button>
+    </div>
+  </header>
+
+  <div class="sidebar" data-navbar>
+
+    <button class="nav-close-btn" aria-label="Cerrar menú" data-nav-toggler>
+      <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+    </button>
+
+    <nav class="navbar">
+      <ul class="navbar-list">
+
+        <li class="navbar-item">
+          <a href="./index.html#home" class="navbar-link" data-nav-link>Inicio</a>
+        </li>
+
+        <li class="navbar-item">
+          <a href="./index.html#categories" class="navbar-link" data-nav-link>Categorías</a>
+        </li>
+
+        <li class="navbar-item">
+          <a href="./index.html#product" class="navbar-link" data-nav-link>Productos</a>
+        </li>
+
+        <li class="navbar-item">
+          <a href="./index.html#blog" class="navbar-link" data-nav-link>Blog</a>
+        </li>
+
+      </ul>
+    </nav>
+
+    <ul class="contact-list">
+
+      <li>
+        <p class="contact-list-title">Contáctanos</p>
+      </li>
+
+      <li class="contact-item">
+        <address class="address">
+          69 Halsey St, Ny 10002, Nueva York, Estados Unidos
+        </address>
+      </li>
+
+      <li class="contact-item">
+        <a href="mailto:support.center@woodex.co" class="contact-link">support.center@woodex.co</a>
+      </li>
+
+      <li class="contact-item">
+        <a href="tel:00001235567890" class="contact-link">(0000) 1235 567890</a>
+      </li>
+
+    </ul>
+
+    <div class="social-wrapper">
+
+      <p class="social-list-title">Síguenos en redes sociales</p>
+
+      <ul class="social-list">
+
+        <li>
+          <a href="#" class="social-link">
+            <ion-icon name="logo-facebook"></ion-icon>
+          </a>
+        </li>
+
+        <li>
+          <a href="#" class="social-link">
+            <ion-icon name="logo-twitter"></ion-icon>
+          </a>
+        </li>
+
+        <li>
+          <a href="#" class="social-link">
+            <ion-icon name="logo-tumblr"></ion-icon>
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+  <div class="overlay" data-overlay data-nav-toggler></div>
+
+  <main class="product-page-main">
+    <div class="product-page-layout" data-product-layout hidden>
+      <article class="product-page-card">
+        <section class="product-page-gallery" aria-label="Fotos del producto">
+          <div class="product-page-photo-frame">
+            <img class="product-page-photo" data-product-photo alt="">
+            <span class="product-page-photo-count" data-product-photo-count></span>
+          </div>
+          <div class="product-page-thumbnails" data-product-thumbnails></div>
+        </section>
+
+        <section class="product-page-info">
+          <p class="product-page-category" data-product-category-label></p>
+          <h1 class="product-page-title" data-product-title></h1>
+          <p class="product-page-description" data-product-description></p>
+          <p class="product-page-price" data-product-price></p>
+          <p class="product-page-price-note">Precio conversable · Se aceptan ofertas</p>
+
+          <div class="product-page-facts">
+            <p><span>Año</span><strong data-product-year>2022</strong></p>
+            <p><span>Estado</span><strong data-product-condition>Seminuevo</strong></p>
+          </div>
+
+          <div class="product-page-delivery">
+            <img class="product-page-delivery-logo" src="https://upload.wikimedia.org/wikipedia/commons/8/85/Santiago_Metro_logo.svg" alt="Logo del Metro de Santiago">
+            <p><strong>Entrega por Línea 1</strong><br>En cualquier estación del Metro de Santiago.</p>
+          </div>
+
+          <a class="product-page-whatsapp-button" data-product-whatsapp target="_blank" rel="noopener noreferrer">
+            Ofertar por WhatsApp <span aria-hidden="true">↗</span>
+          </a>
+          <p class="product-page-whatsapp-note">Se abrirá un mensaje con el producto y el precio para iniciar la conversación.</p>
+        </section>
+      </article>
+
+      <section class="product-page-story">
+        <h2>La historia de esta pieza</h2>
+        <p data-product-story></p>
+      </section>
+    </div>
+
+    <section class="product-page-not-found" data-product-not-found hidden>
+      <p class="product-page-kicker">Reverse</p>
+      <h1>No encontramos este producto</h1>
+      <p>Vuelve a la tienda para elegir otra pieza.</p>
+      <a href="./index.html#product">Volver a la tienda</a>
+    </section>
+  </main>
+
+  <script src="./assets/js/product.js?v=20261207a" defer></script>
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+</body>
+
+</html>

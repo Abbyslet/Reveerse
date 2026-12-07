@@ -1,0 +1,1454 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 
+    - primary meta tag
+  -->
+  <title>Reverse</title>
+  <meta name="title" content="Reverse">
+  <meta name="description" content="Descubre productos y ofertas en Reverse.">
+
+  <!-- 
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/reverse-icon.png" type="image/png">
+
+  <!-- 
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css?v=20261207v">
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;700&family=Mr+De+Haviland&family=Roboto:wght@400;500;700&display=swap"
+    rel="stylesheet">
+
+  <!-- 
+    - preload images
+  -->
+  <link rel="preload" as="image" href="./assets/images/hero-product-1.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-product-2.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-product-3.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-product-4.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-product-5.jpg">
+
+</head>
+
+<body id="top">
+
+  <!-- 
+    - #HEADER
+  -->
+
+  <header class="header" data-header>
+    <div class="container">
+
+      <div class="input-wrapper">
+        <input type="search" name="search" placeholder="Buscar productos..." class="input-field">
+
+        <ion-icon name="search-outline" aria-hidden="true"></ion-icon>
+      </div>
+
+      <a href="#" class="logo" aria-label="Reverse">
+        <img src="./assets/images/reverse-logo.png" alt="Reverse">
+      </a>
+
+      <div class="header-action">
+
+        <button class="header-action-btn" aria-label="Abrir menú" data-nav-toggler>
+          <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+        </button>
+
+      </div>
+
+    </div>
+  </header>
+
+
+
+
+
+  <!-- 
+    - #SIDEBAR
+  -->
+
+  <div class="sidebar" data-navbar>
+
+    <button class="nav-close-btn" aria-label="Cerrar menú" data-nav-toggler>
+      <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+    </button>
+
+    <nav class="navbar">
+      <ul class="navbar-list">
+
+        <li class="navbar-item">
+          <a href="#home" class="navbar-link" data-nav-link>Inicio</a>
+        </li>
+
+        <li class="navbar-item">
+          <a href="#categories" class="navbar-link" data-nav-link>Categorías</a>
+        </li>
+
+        <li class="navbar-item">
+          <a href="#product" class="navbar-link" data-nav-link>Productos</a>
+        </li>
+
+        <li class="navbar-item">
+          <a href="#blog" class="navbar-link" data-nav-link>Blog</a>
+        </li>
+
+      </ul>
+    </nav>
+
+    <ul class="contact-list">
+
+      <li>
+        <p class="contact-list-title">Contáctanos</p>
+      </li>
+
+      <li class="contact-item">
+        <address class="address">
+          69 Halsey St, Ny 10002, Nueva York, Estados Unidos
+        </address>
+      </li>
+
+      <li class="contact-item">
+        <a href="mailto:support.center@woodex.co" class="contact-link">support.center@woodex.co</a>
+      </li>
+
+      <li class="contact-item">
+        <a href="tel:00001235567890" class="contact-link">(0000) 1235 567890</a>
+      </li>
+
+    </ul>
+
+    <div class="social-wrapper">
+
+      <p class="social-list-title">Síguenos en redes sociales</p>
+
+      <ul class="social-list">
+
+        <li>
+          <a href="#" class="social-link">
+            <ion-icon name="logo-facebook"></ion-icon>
+          </a>
+        </li>
+
+        <li>
+          <a href="#" class="social-link">
+            <ion-icon name="logo-twitter"></ion-icon>
+          </a>
+        </li>
+
+        <li>
+          <a href="#" class="social-link">
+            <ion-icon name="logo-tumblr"></ion-icon>
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+  <div class="overlay" data-overlay data-nav-toggler></div>
+
+
+
+
+
+  <main>
+    <article>
+
+      <!-- 
+        - #HERO
+      -->
+
+      <section class="section hero" id="home" aria-label="Inicio">
+        <div class="container">
+
+          <ul class="hero-list">
+
+            <li class="promo-strip">
+              <div class="promo-strip-copy">
+                <h1>Encuentra lo que no estabas buscando.</h1>
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #PRODUCTS
+      -->
+
+      <section class="section product" id="product" aria-label="Productos">
+        <div class="container">
+
+          <div class="title-wrapper">
+            <h2 class="h2 section-title">Productos populares</h2>
+
+          </div>
+
+          <ul class="grid-list product-list" data-filter="all">
+
+            <li class="decoration">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-1.jpg" width="300" height="300" loading="lazy"
+                    alt="Ramo decorativo" class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Ramo decorativo</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="10000">$10.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="accessory" data-product-category="Dispositivos electrónicos" data-product-images='["./assets/images/Canon1.png","./assets/images/Canon2.png","./assets/images/Canon3.png","./assets/images/Canon4.png"]'>
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/canon-sin-fondo.png" width="300" height="300" loading="lazy" alt="Cámara Canon"
+                    class="img-cover product-cutout">
+                  <span class="product-vintage-tag">Vintage</span>
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Cámara Canon</a>
+                  </h3>
+
+                  <p class="card-description">Cámara analógica vintage con flash integrado y correa.</p>
+
+                  <div class="card-price">
+                    <data class="price" value="35000">$35.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="decoration">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-3.jpg" width="300" height="300" loading="lazy"
+                    alt="Planta artificial en maceta" class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Planta artificial en maceta</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="40000">$40.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+      <!--
+        - #CATEGORIES
+      -->
+
+      <section class="section category-section" id="categories" aria-label="Categorías">
+        <div class="container">
+
+          <div class="category-list">
+
+            <button class="category-card" type="button" data-filter-btn="decoration" data-category-btn>
+              <span class="category-icon">
+                <img src="https://images.unsplash.com/photo-1758887952896-8491d393afe2?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="">
+              </span>
+              <span class="category-card-title">Relojes</span>
+            </button>
+
+            <button class="category-card" type="button" data-filter-btn="accessory" data-category-btn>
+              <span class="category-icon">
+                <img src="https://images.unsplash.com/photo-1642243747081-eedd813fe7c9?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="">
+              </span>
+              <span class="category-card-title">Dispositivos electrónicos</span>
+            </button>
+
+            <button class="category-card" type="button" data-filter-btn="all" data-category-btn>
+              <span class="category-icon">
+                <img src="https://images.unsplash.com/photo-1616928231359-fc8b7e244c3b?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt="">
+              </span>
+              <span class="category-card-title">Colección</span>
+            </button>
+
+            <button class="category-card" type="button" data-filter-btn="furniture" data-category-btn>
+              <span class="category-icon"><img src="./assets/images/hero-product-2.jpg" alt=""></span>
+              <span class="category-card-title">Hogar y muebles</span>
+            </button>
+
+            <button class="category-card" type="button" data-filter-btn="decoration" data-category-btn>
+              <span class="category-icon"><img src="./assets/images/hero-product-3.jpg" alt=""></span>
+              <span class="category-card-title">Decoración</span>
+            </button>
+
+            <button class="category-card" type="button" data-filter-btn="accessory" data-category-btn>
+              <span class="category-icon"><img src="https://images.unsplash.com/photo-1618677366787-9727aacca7ea?auto=format&amp;fit=crop&amp;w=500&amp;q=80" alt=""></span>
+              <span class="category-card-title">Accesorios</span>
+            </button>
+
+            <button class="category-card" type="button" data-filter-btn="accessory" data-category-btn>
+              <span class="category-icon"><img src="./assets/images/product-5.jpg" alt=""></span>
+              <span class="category-card-title">Para la casa</span>
+            </button>
+
+          </div>
+
+          <div class="offers-message">
+            <p class="offers-title">Se aceptan ofertas</p>
+            <p>¿Algo te gustó? Siéntete libre de hacer tu oferta.</p>
+          </div>
+
+        </div>
+      </section>
+
+
+
+
+      <section class="section product product-more" aria-label="Más productos">
+        <div class="container">
+
+          <div class="title-wrapper">
+            <h2 class="h2 section-title">Más productos</h2>
+          </div>
+
+          <ul class="grid-list product-list" data-filter="all">
+
+            <li class="accessory">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-4.jpg" width="300" height="300" loading="lazy" alt="Jarra verde oscuro"
+                    class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Jarra verde oscuro</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="17100">$17.100</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="accessory">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-5.jpg" width="300" height="300" loading="lazy"
+                    alt="Vasos" class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Vasos</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="21000">$21.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="accessory" data-product-images='["./assets/images/RayBan1.png","./assets/images/RayBan2.png","./assets/images/RayBan3.png"]'>
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/rayban-sin-fondo.png" width="300" height="300" loading="lazy" alt="Lentes Ray-Ban"
+                    class="img-cover product-cutout">
+                  <span class="product-vintage-tag">Vintage</span>
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Lentes Ray-Ban</a>
+                  </h3>
+
+                  <p class="card-description">Diseño redondo, marco metálico dorado y lentes oscuros.</p>
+
+                  <div class="card-price">
+                    <data class="price" value="50000">$50.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="accessory">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-7.jpg" width="300" height="300" loading="lazy"
+                    alt="Botella de vidrio" class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Botella de vidrio</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="30100">$30.100</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="accessory">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-8.jpg" width="300" height="300" loading="lazy"
+                    alt="Lámparas para sala y dormitorio" class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Lámparas para sala y dormitorio</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="45000">$45.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="furniture">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-9.jpg" width="300" height="300" loading="lazy" alt="Silla Nancy"
+                    class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Silla Nancy</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="90000">$90.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="furniture">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-10.jpg" width="300" height="300" loading="lazy" alt="Silla sencilla"
+                    class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Silla sencilla</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="40000">$40.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="decoration">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-11.jpg" width="300" height="300" loading="lazy" alt="Bandeja de madera"
+                    class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Bandeja de madera</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="46000">$46.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="furniture">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-12.jpg" width="300" height="300" loading="lazy" alt="Mesa negra"
+                    class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Mesa negra</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="67000">$67.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="furniture">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-13.jpg" width="300" height="300" loading="lazy"
+                    alt="Mesa de pino" class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Mesa de pino</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="50000">$50.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="accessory">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-14.jpg" width="300" height="300" loading="lazy"
+                    alt="Tetera para té negro" class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Tetera para té negro</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="25000">$25.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="decoration">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-15.jpg" width="300" height="300" loading="lazy"
+                    alt="Decoración original" class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Decoración original</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="15000">$15.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="decoration">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-16.jpg" width="300" height="300" loading="lazy"
+                    alt="Florero" class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Florero</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="77000">$77.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="decoration">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-17.jpg" width="300" height="300" loading="lazy" alt="Huevos de madera"
+                    class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Huevos de madera</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="19000">$19.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="decoration">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-18.jpg" width="300" height="300" loading="lazy" alt="Caja de madera"
+                    class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Caja de madera</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="27000">$27.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+            <li class="accessory">
+              <div class="product-card">
+
+                <a href="#" class="card-banner img-holder has-before" style="--width: 300; --height: 300;">
+                  <img src="./assets/images/product-19.jpg" width="300" height="300" loading="lazy" alt="Tazas de madera"
+                    class="img-cover">
+
+                  <ul class="card-action-list">
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir al carrito" title="Añadir al carrito">
+                        <ion-icon name="bag-handle-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                    <li>
+                      <button class="card-action-btn" aria-label="Añadir a favoritos" title="Añadir a favoritos">
+                        <ion-icon name="heart-outline" aria-hidden="true"></ion-icon>
+                      </button>
+                    </li>
+
+                  </ul>
+                </a>
+
+                <div class="card-content">
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Tazas de madera</a>
+                  </h3>
+
+                  <div class="card-price">
+                    <data class="price" value="29000">$29.000</data>
+                  </div>
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #BLOG
+      -->
+
+      <section class="section blog" id="blog" aria-label="blog">
+        <div class="container">
+
+          <div class="title-wrapper">
+            <h2 class="h2 section-title">Explora nuestro blog</h2>
+
+            <a href="#" class="btn-link">
+              <span class="span">Ver todo</span>
+
+              <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+            </a>
+          </div>
+
+          <ul class="grid-list">
+
+            <li>
+              <div class="blog-card">
+
+                <div class="card-banner img-holder" style="--width: 374; --height: 243;">
+                  <img src="./assets/images/blog-1.jpg" width="374" height="243" loading="lazy"
+                    alt="Productos únicos para sorprender en tu hogar en 2022." class="img-cover">
+
+                  <a href="#" class="card-btn">
+                    <span class="span">Leer más</span>
+
+                    <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                  </a>
+                </div>
+
+                <div class="card-content">
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Productos únicos para sorprender en tu hogar en 2022.</a>
+                  </h3>
+
+                  <ul class="card-meta-list">
+
+                    <li class="card-meta-item">
+                      <time class="card-meta-text" datetime="2022-09-27">27 de noviembre de 2022</time>
+                    </li>
+
+                    <li class="card-meta-item">
+                      <a href="#" class="card-meta-text">Administrador</a>
+                    </li>
+
+                    <li class="card-meta-item">
+                      en <a href="#" class="card-meta-text">deco</a>
+                    </li>
+
+                  </ul>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="blog-card">
+
+                <div class="card-banner img-holder" style="--width: 374; --height: 243;">
+                  <img src="./assets/images/blog-2.jpg" width="374" height="243" loading="lazy"
+                    alt="Alfombras a rayas azul marino y blanco" class="img-cover">
+
+                  <a href="#" class="card-btn">
+                    <span class="span">Leer más</span>
+
+                    <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                  </a>
+                </div>
+
+                <div class="card-content">
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Alfombras a rayas azul marino y blanco</a>
+                  </h3>
+
+                  <ul class="card-meta-list">
+
+                    <li class="card-meta-item">
+                      <time class="card-meta-text" datetime="2022-09-25">25 de noviembre de 2022</time>
+                    </li>
+
+                    <li class="card-meta-item">
+                      <a href="#" class="card-meta-text">Administrador</a>
+                    </li>
+
+                    <li class="card-meta-item">
+                      en <a href="#" class="card-meta-text">deco</a>
+                    </li>
+
+                  </ul>
+
+                </div>
+
+              </div>
+            </li>
+
+            <li>
+              <div class="blog-card">
+
+                <div class="card-banner img-holder" style="--width: 374; --height: 243;">
+                  <img src="./assets/images/blog-3.jpg" width="374" height="243" loading="lazy"
+                    alt="Escalera flotante blanca Woodex" class="img-cover">
+
+                  <a href="#" class="card-btn">
+                    <span class="span">Leer más</span>
+
+                    <ion-icon name="add-outline" aria-hidden="true"></ion-icon>
+                  </a>
+                </div>
+
+                <div class="card-content">
+
+                  <h3 class="h3">
+                    <a href="#" class="card-title">Escalera flotante blanca Woodex</a>
+                  </h3>
+
+                  <ul class="card-meta-list">
+
+                    <li class="card-meta-item">
+                      <time class="card-meta-text" datetime="2022-09-18">18 de noviembre de 2022</time>
+                    </li>
+
+                    <li class="card-meta-item">
+                      <a href="#" class="card-meta-text">Administrador</a>
+                    </li>
+
+                    <li class="card-meta-item">
+                      en <a href="#" class="card-meta-text">deco</a>
+                    </li>
+
+                  </ul>
+
+                </div>
+
+              </div>
+            </li>
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+
+    </article>
+  </main>
+
+
+
+
+
+
+  <!-- 
+    - #FOOTER
+  -->
+
+  <footer class="footer">
+    <div class="container">
+
+      <div class="footer-top section">
+
+        <div class="footer-brand">
+
+          <a href="#" class="logo" aria-label="Reverse">
+            <img src="./assets/images/reverse-logo.png" alt="Reverse">
+          </a>
+
+          <ul>
+
+            <li class="footer-list-item">
+              <ion-icon name="location-sharp" aria-hidden="true"></ion-icon>
+
+              <address class="address">
+                Entregas en cualquier estación de la Línea 1 del Metro.
+              </address>
+            </li>
+
+            <li class="footer-list-item">
+              <ion-icon name="call-sharp" aria-hidden="true"></ion-icon>
+
+              <a href="tel:+1234567890" class="footer-link">+1234567890</a>
+            </li>
+
+            <li>
+              <ul class="social-list">
+
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="logo-facebook"></ion-icon>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="logo-twitter"></ion-icon>
+                  </a>
+                </li>
+
+                <li>
+                  <a href="#" class="social-link">
+                    <ion-icon name="logo-tumblr"></ion-icon>
+                  </a>
+                </li>
+
+              </ul>
+            </li>
+
+          </ul>
+
+        </div>
+
+        <ul class="footer-list">
+
+          <li>
+            <p class="footer-list-title">Ayuda e información</p>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Ayuda y contacto</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Devoluciones y reembolsos</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Tiendas en línea</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Términos y condiciones</a>
+          </li>
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+            <p class="footer-list-title">Sobre nosotros</p>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Sobre nosotros</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Qué hacemos</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Preguntas frecuentes</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Contáctanos</a>
+          </li>
+
+        </ul>
+
+        <div class="footer-list">
+
+          <p class="footer-list-title">Boletín</p>
+
+          <form action="" class="footer-form">
+            <input type="email" name="email_address" placeholder="Tu correo electrónico" required class="email-field">
+
+            <button type="submit" class="footer-form-btn">
+              <ion-icon name="arrow-forward" aria-hidden="true"></ion-icon>
+            </button>
+          </form>
+
+          <div class="wrapper">
+
+            <a href="#" class="footer-link">Términos y condiciones</a>
+            <a href="#" class="footer-link">Política de privacidad</a>
+            <a href="#" class="footer-link">Mapa</a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <p class="copyright">
+          &copy; 2022 Todos los derechos reservados por <a href="#" class="copyright-link">codewithsadee</a>.
+        </p>
+
+      </div>
+
+    </div>
+  </footer>
+
+
+
+
+
+  <!-- 
+    - #BACK TO TOP
+  -->
+
+  <a href="#top" class="back-top-btn" aria-label="Volver arriba" data-back-top-btn>
+    <ion-icon name="arrow-up" aria-hidden="true"></ion-icon>
+  </a>
+
+
+
+
+
+  <!-- 
+    - custom js link
+  -->
+  <script src="./assets/js/script.js?v=20261207n" defer></script>
+
+  <!-- 
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
