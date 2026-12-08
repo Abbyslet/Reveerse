@@ -1407,6 +1407,32 @@ a.card-meta-text:is(:hover, :focus) { color: var(--tan-crayola); }
 .product-card .card-action-list { display: none !important; }
 .product-opening { position: fixed; inset: 0; z-index: 9999; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; background: rgba(255, 252, 247, .96); color: #35291e; font-size: 20px; opacity: 0; transition: opacity .2s ease; }
 .product-opening.visible { opacity: 1; }
+.reverse-blog-preview { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); max-width: 1050px; overflow: hidden; background: #f8f5ef; color: #28211d; }
+.reverse-blog-preview img { width: 100%; height: 100%; min-height: 300px; object-fit: cover; }
+.reverse-blog-preview div { align-self: center; padding: clamp(25px, 5vw, 65px); }
+.reverse-blog-preview span, .journal-kicker { color: #8c693f; font-family: sans-serif; font-size: 12px; font-weight: 700; letter-spacing: .14em; }
+.reverse-blog-preview h3 { margin: 18px 0; font-size: clamp(26px, 3vw, 40px); line-height: 1.12; }
+.reverse-blog-preview p { font-size: 17px; line-height: 1.6; }
+.reverse-blog-preview strong { display: block; margin-top: 20px; color: #8c693f; }
+.journal-body { background: #fffdf9; color: #29231f; }
+.journal-header { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: auto; padding: 20px 30px; }
+.journal-header img { width: 140px; }
+.journal-back { font-size: 15px; color: #71583c; }
+.journal { max-width: 1100px; margin: auto; padding: 55px 30px 90px; }
+.journal-intro { max-width: 800px; margin: 0 auto 46px; text-align: center; }
+.journal-intro h1 { margin: 20px 0; font-size: clamp(38px, 6vw, 70px); line-height: 1.05; }
+.journal-intro p { font-size: 21px; line-height: 1.6; color: #635950; }
+.journal-hero img { width: 100%; max-height: 480px; object-fit: cover; }
+.journal-row { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(35px, 7vw, 100px); align-items: center; margin-top: 90px; }
+.journal-row img { width: 100%; height: 390px; object-fit: contain; background: #f5f1e9; }
+.journal-row h2, .journal-callout h2 { font-size: clamp(32px, 4vw, 48px); line-height: 1.1; margin: 18px 0 22px; }
+.journal-row p, .journal-callout p { font-size: 18px; line-height: 1.8; margin-top: 16px; color: #5e544c; }
+.journal-callout { margin-top: 100px; padding: clamp(30px, 6vw, 75px); background: #f4ede0; text-align: center; }
+.journal-callout p { max-width: 700px; margin: auto; }
+.journal-callout a { display: inline-block; margin-top: 28px; padding: 15px 25px; background: #29231f; color: white; }
+.journal-callout small { display: block; margin-top: 12px; font-size: 14px; }
+.journal-footer { display: flex; justify-content: space-between; gap: 20px; padding: 25px max(30px, calc((100% - 1100px)/2)); border-top: 1px solid #e9e1d6; }
+@media (max-width: 700px) { .reverse-blog-preview, .journal-row { grid-template-columns: 1fr; } .reverse-blog-preview img { min-height: 220px; max-height: 280px; } .journal { padding: 35px 20px 60px; } .journal-row { gap: 24px; margin-top: 55px; } .journal-row img { height: 260px; } .journal-reverse img { order: 2; } .journal-callout { margin-top: 60px; } .journal-footer { flex-direction: column; } }
 .product-opening-spinner { width: 38px; height: 38px; border: 3px solid #eadcc8; border-top-color: #a97742; border-radius: 50%; animation: product-spin .8s linear infinite; }
 @keyframes product-spin { to { transform: rotate(360deg); } }
 @media (prefers-reduced-motion: reduce) { .product-opening { transition: none; } .product-opening-spinner { animation-duration: 1.8s; } }
