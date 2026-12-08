@@ -851,6 +851,10 @@ body.active { overflow: hidden; }
   display: block;
   animation: fadeUp 1s ease forwards;
 }
+.product-list[data-filter="coleccion"] > .filter-coleccion,
+.product-list[data-filter="vintage"] > .filter-vintage,
+.product-list[data-filter="tecnologia"] > .filter-tecnologia,
+.product-list[data-filter="raros"] > .filter-raros { display: block; animation: fadeUp 1s ease forwards; }
 
 @keyframes fadeUp {
   0% {

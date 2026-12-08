@@ -80,6 +80,11 @@ if (primaryProductList && moreProductList) {
   const products = [...primaryProductList.children, ...moreProductList.children];
   products.forEach((product) => {
     const title = product.querySelector('.card-title')?.textContent.trim();
+    const tag = product.querySelector('.product-vintage-tag')?.textContent.trim().toLowerCase();
+    if (tag === 'colección') product.classList.add('filter-coleccion');
+    if (tag === 'vintage') product.classList.add('filter-vintage');
+    if (tag === 'raro') product.classList.add('filter-raros');
+    if (product.dataset.productCategory === 'Dispositivos electrónicos') product.classList.add('filter-tecnologia');
     if (title === 'Cámara Canon' || title === 'Lentes Ray-Ban' || title === 'Colección Super Campeones Vol. 8' || title === 'Colección cómics DC' || title === 'Tableta gráfica Genius' || title === 'Gafas Sony' || title === 'iPhone 11' || title === 'Azucarera') {
       primaryProductList.appendChild(product);
     } else {
