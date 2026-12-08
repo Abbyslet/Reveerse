@@ -80,7 +80,7 @@ if (primaryProductList && moreProductList) {
   const products = [...primaryProductList.children, ...moreProductList.children];
   products.forEach((product) => {
     const title = product.querySelector('.card-title')?.textContent.trim();
-    if (title === 'Cámara Canon' || title === 'Lentes Ray-Ban' || title === 'Colección Super Campeones Vol. 8' || title === 'Colección cómics DC' || title === 'Tableta gráfica Genius' || title === 'Gafas Sony' || title === 'iPhone 11') {
+    if (title === 'Cámara Canon' || title === 'Lentes Ray-Ban' || title === 'Colección Super Campeones Vol. 8' || title === 'Colección cómics DC' || title === 'Tableta gráfica Genius' || title === 'Gafas Sony' || title === 'iPhone 11' || title === 'Azucarera') {
       primaryProductList.appendChild(product);
     } else {
       product.remove();

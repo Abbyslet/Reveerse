@@ -46,7 +46,8 @@ if (!title || !images.length || !images[0]?.src) {
     "Colección cómics DC": "Colección de 3 cómics de DC: La Edad de Bronce. Por ahora se muestra la portada; las demás fotos se añadirán cuando estén disponibles.",
     "Tableta gráfica Genius": "Tableta gráfica Genius seminueva, ideal para dibujo y diseño.",
     "Gafas Sony": "Gafas Sony de colección, una pieza retro para coleccionistas.",
-    "iPhone 11": "iPhone 11 de segunda mano, disponible por $40.000."
+    "iPhone 11": "iPhone 11 de segunda mano, disponible por $40.000.",
+    "Azucarera": "Azucarera amarilla de estilo retro, con cierre metálico y un delicado diseño floral."
   };
   descriptionElement.textContent = query.get("description") || descriptions[title] || "Una pieza especial, elegida por su estilo y personalidad, lista para encontrar un nuevo hogar.";
   document.querySelector("[data-product-price]").textContent = query.get("price") || "Precio por consultar";
