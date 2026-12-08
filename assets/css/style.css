@@ -453,6 +453,21 @@ body.active { overflow: hidden; }
   text-shadow: 0 2px 10px hsla(0, 0%, 0%, 0.55);
 }
 
+.metro-delivery {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 18px 24px;
+  background: #fff;
+  color: var(--smokey-black);
+  font-family: var(--ff-roboto);
+}
+.metro-delivery img { width: 44px; height: 38px; object-fit: contain; flex: 0 0 44px; }
+.metro-delivery p { display: flex; flex-direction: column; gap: 3px; line-height: 1.4; }
+.metro-delivery strong { font-size: 15px; font-weight: 700; }
+.metro-delivery span { color: var(--granite-gray); font-size: 13px; }
+
 .hero-card { position: relative; }
 
 .hero-price {
