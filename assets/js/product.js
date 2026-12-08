@@ -108,4 +108,20 @@ if (!title || !images.length || !images[0]?.src) {
   });
 
   selectPhoto(activeIndex);
+  const frame = document.querySelector(".product-page-photo-frame");
+  let touchStart = null;
+  frame.addEventListener("touchstart", (event) => {
+    const touch = event.changedTouches[0];
+    touchStart = { x: touch.clientX, y: touch.clientY };
+  }, { passive: true });
+  frame.addEventListener("touchend", (event) => {
+    if (!touchStart || images.length < 2) return;
+    const touch = event.changedTouches[0];
+    const dx = touch.clientX - touchStart.x;
+    const dy = touch.clientY - touchStart.y;
+    touchStart = null;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
+      selectPhoto((activeIndex + (dx < 0 ? 1 : -1) + images.length) % images.length);
+    }
+  }, { passive: true });
 }

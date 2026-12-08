@@ -132,6 +132,9 @@ const getProductInfo = function (card) {
   } catch {
     images = [];
   }
+  if (image?.src && !images.some((item) => item.src === image.src)) {
+    images.unshift({ src: image.src, alt: image.alt || title });
+  }
 
   const categoryMap = { decoration: "Decoración", accessory: "Accesorios", furniture: "Muebles" };
 
@@ -166,5 +169,11 @@ document.addEventListener("click", (event) => {
   Object.entries(details).forEach(([key, value]) => {
     productUrl.searchParams.set(key, typeof value === "string" ? value : JSON.stringify(value));
   });
-  window.location.assign(productUrl.href);
+  const loading = document.createElement("div");
+  loading.className = "product-opening";
+  loading.setAttribute("role", "status");
+  loading.innerHTML = '<span class="product-opening-spinner"></span><span>Preparando tu descubrimiento...</span>';
+  document.body.append(loading);
+  requestAnimationFrame(() => loading.classList.add("visible"));
+  window.setTimeout(() => window.location.assign(productUrl.href), 250);
 });
