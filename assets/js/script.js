@@ -80,7 +80,7 @@ if (primaryProductList && moreProductList) {
   const products = [...primaryProductList.children, ...moreProductList.children];
   products.forEach((product) => {
     const title = product.querySelector('.card-title')?.textContent.trim();
-    if (title === 'Cámara Canon' || title === 'Lentes Ray-Ban') {
+    if (title === 'Cámara Canon' || title === 'Lentes Ray-Ban' || title === 'Colección Super Campeones Vol. 8') {
       primaryProductList.appendChild(product);
     } else {
       product.remove();
@@ -138,6 +138,7 @@ const getProductInfo = function (card) {
   return {
     title,
     price,
+    description: card.querySelector(".card-description")?.textContent.trim() || "",
     category: listing?.dataset.productCategory
       || card.querySelector(".card-text")?.textContent.trim()
       || relatedCard?.querySelector(".card-text")?.textContent.trim()

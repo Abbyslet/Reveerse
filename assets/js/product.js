@@ -41,7 +41,8 @@ if (!title || !images.length || !images[0]?.src) {
   }
   const descriptions = {
     "Cámara Canon": "Cámara Canon vintage de estilo clásico, con flash integrado y correa. Una pieza con carácter para amantes de la fotografía retro.",
-    "Lentes Ray-Ban": "Lentes Ray-Ban de marco metálico dorado, forma redonda y cristales oscuros. Un clásico vintage que suma estilo y personalidad."
+    "Lentes Ray-Ban": "Lentes Ray-Ban de marco metálico dorado, forma redonda y cristales oscuros. Un clásico vintage que suma estilo y personalidad.",
+    "Colección Super Campeones Vol. 8": "Colección completa de 7 unidades de Super Campeones Vol. 8. Por ahora se muestra la portada; las demás fotos se añadirán cuando estén disponibles."
   };
   descriptionElement.textContent = query.get("description") || descriptions[title] || "Una pieza especial, elegida por su estilo y personalidad, lista para encontrar un nuevo hogar.";
   document.querySelector("[data-product-price]").textContent = query.get("price") || "Precio por consultar";
